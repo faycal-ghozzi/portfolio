@@ -226,3 +226,40 @@ h3 code { @apply !text-lg md:!text-xl; }
 pre { @apply !px-0 rounded-lg overflow-x-auto py-4; }
 pre [data-line] { @apply px-4; }
 code { @apply text-sm md:text-base !leading-loose; }
+
+/* ─── Small screens (phones, folded foldables) ─── */
+html, body { overflow-x: clip; }
+.contact-grid > *, .hero-grid > *, .about-grid > *, .projects-grid > *, .skills-grid > * { min-width: 0; }
+
+@media (max-width: 900px) {
+  .pg-section { padding: 80px 0 !important; }
+  .hero-grid { padding: 48px 28px !important; gap: 36px !important; }
+  .pg-container { padding: 0 28px !important; }
+}
+
+@media (max-width: 640px) {
+  .pg-nav { padding: 0 16px !important; }
+  .pg-section { padding: 64px 0 !important; }
+  .pg-container { padding: 0 18px !important; }
+  .hero-grid { padding: 32px 18px 48px !important; }
+
+  .hero-stats { display: grid !important; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px !important; margin-top: 40px !important; padding-top: 28px !important; }
+  .hero-stats .font-display { font-size: 28px !important; }
+
+  .pg-project-card { padding: 24px 20px !important; border-radius: 20px !important; }
+  .contact-card { padding: 28px 18px !important; border-radius: 24px !important; }
+
+  .exp-row { gap: 14px !important; }
+  .exp-line { left: 15px !important; }
+  .exp-dot { width: 32px !important; height: 32px !important; border-width: 2px !important; }
+  .exp-dot img { width: 22px !important; height: 22px !important; }
+  .exp-card { padding: 20px 18px !important; }
+  .exp-head { flex-direction: column; align-items: flex-start !important; gap: 6px !important; }
+
+  .edu-card { flex-direction: column; align-items: flex-start !important; padding: 22px 20px !important; gap: 14px !important; }
+  .cert-card { padding: 20px !important; gap: 14px !important; }
+}
+
+@media (hover: none) {
+  .pg-project-card:hover, .exp-card:hover, .edu-card:hover, .cert-card:hover { transform: none !important; }
+}

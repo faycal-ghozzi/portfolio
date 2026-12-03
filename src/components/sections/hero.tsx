@@ -211,7 +211,7 @@ export function HeroSection() {
 
           {/* Stats */}
           <div
-            className="pg-fade-up"
+            className="pg-fade-up hero-stats"
             style={{
               animationDelay: "0.7s",
               display: "flex",

@@ -20,8 +20,8 @@ export function SkillsSection() {
   } as Record<string, string>;
 
   return (
-    <section id="skills" style={{ padding: "100px 0", position: "relative", zIndex: 1 }}>
-      <div style={{ maxWidth: "1100px", margin: "0 auto", padding: "0 40px" }}>
+    <section id="skills" className="pg-section" style={{ padding: "100px 0", position: "relative", zIndex: 1 }}>
+      <div className="pg-container" style={{ maxWidth: "1100px", margin: "0 auto", padding: "0 40px" }}>
         <Reveal>
           <div
             style={{

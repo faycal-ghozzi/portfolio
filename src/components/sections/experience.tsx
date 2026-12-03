@@ -17,8 +17,8 @@ export function ExperienceSection() {
   const s = DATA.sections;
 
   return (
-    <section id="experience" style={{ padding: "100px 0", position: "relative", zIndex: 1 }}>
-      <div style={{ maxWidth: "1100px", margin: "0 auto", padding: "0 40px" }}>
+    <section id="experience" className="pg-section" style={{ padding: "100px 0", position: "relative", zIndex: 1 }}>
+      <div className="pg-container" style={{ maxWidth: "1100px", margin: "0 auto", padding: "0 40px" }}>
         <Reveal>
           <div
             style={{
@@ -59,6 +59,7 @@ export function ExperienceSection() {
         <div style={{ position: "relative" }}>
           {/* Vertical line */}
           <div
+            className="exp-line"
             style={{
               position: "absolute",
               left: "23px",
@@ -74,6 +75,7 @@ export function ExperienceSection() {
             return (
               <Reveal key={job.company} delay={`${i * 0.1}s`}>
                 <div
+                  className="exp-row"
                   style={{
                     display: "flex",
                     gap: "32px",
@@ -84,6 +86,7 @@ export function ExperienceSection() {
                   {/* Dot */}
                   <div style={{ flexShrink: 0, position: "relative", zIndex: 1 }}>
                     <div
+                      className="exp-dot"
                       style={{
                         width: "48px",
                         height: "48px",
@@ -114,11 +117,13 @@ export function ExperienceSection() {
 
                   {/* Card */}
                   <div
+                    className="exp-card"
                     style={{
                       background: "var(--pg-surface)",
                       border: "1.5px solid var(--pg-border)",
                       borderRadius: "20px",
                       padding: "28px 32px",
+                      minWidth: 0,
                       flex: 1,
                       transition: "all 0.3s var(--pg-ease)",
                     }}
@@ -135,7 +140,7 @@ export function ExperienceSection() {
                       el.style.borderColor = "var(--pg-border)";
                     }}
                   >
-                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "6px" }}>
+                    <div className="exp-head" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "6px", gap: "10px" }}>
                       <div
                         style={{
                           fontSize: "12px",

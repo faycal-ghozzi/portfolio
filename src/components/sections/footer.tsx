@@ -22,7 +22,7 @@ export function Footer() {
         gap: "12px",
       }}
     >
-      <div style={{ display: "flex", alignItems: "center", gap: "4px" }}>
+      <div style={{ display: "flex", alignItems: "center", justifyContent: "center", flexWrap: "wrap", gap: "4px", textAlign: "center" }}>
         © 2026 Fayçal Ghozzi · Made with{" "}
         <span className="pg-heartbeat" style={{ color: "var(--pg-primary)" }}>❤️</span>
         {" "}in Strasbourg

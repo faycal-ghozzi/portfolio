@@ -11,10 +11,10 @@ export function EducationSection() {
   return (
     <section
       id="education"
-      className="section-tinted"
+      className="section-tinted pg-section"
       style={{ padding: "100px 0", position: "relative", zIndex: 1 }}
     >
-      <div style={{ maxWidth: "1100px", margin: "0 auto", padding: "0 40px" }}>
+      <div className="pg-container" style={{ maxWidth: "1100px", margin: "0 auto", padding: "0 40px" }}>
         <Reveal>
           <div
             style={{
@@ -55,6 +55,7 @@ export function EducationSection() {
           {DATA.education.map((edu, i) => (
             <Reveal key={edu.school} delay={`${i * 0.1}s`}>
               <div
+                className="edu-card"
                 style={{
                   background: "var(--pg-surface)",
                   border: "1.5px solid var(--pg-border)",

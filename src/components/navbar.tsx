@@ -33,6 +33,7 @@ export default function Navbar() {
   const { theme, setTheme } = useTheme();
   const [scrolled, setScrolled] = useState(false);
   const [progress, setProgress] = useState(0);
+  const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
     const handler = () => {
@@ -45,6 +46,14 @@ export default function Navbar() {
   }, []);
 
   const s = DATA.sections;
+
+  const navLinks = [
+    { href: "#about",       label: s.about },
+    { href: "#skills",      label: s.skillsBadge },
+    { href: "#projects",    label: s.projectsLabel },
+    { href: "#experience",  label: s.expBadge },
+    { href: "#contact",     label: s.hireMe, cta: true },
+  ];
 
   return (
     <>
@@ -67,6 +76,7 @@ export default function Navbar() {
 
       {/* Navbar */}
       <nav
+        className="pg-nav"
         style={{
           position: "fixed",
           top: 0,
@@ -79,13 +89,13 @@ export default function Navbar() {
           alignItems: "center",
           padding: "0 40px",
           transition: "background 0.4s, box-shadow 0.4s",
-          background: scrolled
+          background: scrolled || menuOpen
             ? theme === "dark"
               ? "rgba(19,17,26,0.88)"
               : "rgba(250,249,246,0.88)"
             : "transparent",
-          backdropFilter: scrolled ? "blur(16px)" : "none",
-          boxShadow: scrolled ? "0 1px 0 var(--pg-border)" : "none",
+          backdropFilter: scrolled || menuOpen ? "blur(16px)" : "none",
+          boxShadow: scrolled || menuOpen ? "0 1px 0 var(--pg-border)" : "none",
         }}
       >
         {/* Logo */}
@@ -107,16 +117,10 @@ export default function Navbar() {
 
         {/* Nav links - hidden on mobile */}
         <ul
-          className="hidden sm:flex"
+          className="hidden lg:flex"
           style={{ gap: "4px", listStyle: "none", margin: 0, padding: 0 }}
         >
-          {[
-            { href: "#about",       label: s.about },
-            { href: "#skills",      label: s.skillsBadge },
-            { href: "#projects",    label: s.projectsLabel },
-            { href: "#experience",  label: s.expBadge },
-            { href: "#contact",     label: s.hireMe, cta: true },
-          ].map(({ href, label, cta }) => (
+          {navLinks.map(({ href, label, cta }) => (
             <li key={href}>
               <a
                 href={href}
@@ -226,8 +230,74 @@ export default function Navbar() {
           >
             {theme === "dark" ? "☀️" : "🌙"}
           </button>
+
+          {/* Mobile menu toggle */}
+          <button
+            className="flex lg:hidden"
+            onClick={() => setMenuOpen((v) => !v)}
+            aria-label="Menu"
+            aria-expanded={menuOpen}
+            aria-controls="pg-mobile-menu"
+            style={{
+              width: "44px",
+              height: "44px",
+              borderRadius: "50%",
+              border: "2px solid var(--pg-border)",
+              background: "var(--pg-surface)",
+              color: "var(--pg-text)",
+              cursor: "pointer",
+              alignItems: "center",
+              justifyContent: "center",
+              fontSize: "18px",
+              lineHeight: 1,
+            }}
+          >
+            {menuOpen ? "✕" : "☰"}
+          </button>
         </div>
       </nav>
+
+      {/* Mobile menu panel */}
+      {menuOpen && (
+        <div
+          id="pg-mobile-menu"
+          className="flex lg:hidden"
+          style={{
+            position: "fixed",
+            top: "70px",
+            left: 0,
+            right: 0,
+            zIndex: 999,
+            background: theme === "dark" ? "rgba(19,17,26,0.96)" : "rgba(250,249,246,0.96)",
+            backdropFilter: "blur(16px)",
+            borderBottom: "1px solid var(--pg-border)",
+            padding: "12px 16px 20px",
+            flexDirection: "column",
+            gap: "4px",
+          }}
+        >
+          {navLinks.map(({ href, label, cta }) => (
+            <a
+              key={href}
+              href={href}
+              onClick={() => setMenuOpen(false)}
+              style={{
+                padding: "14px 16px",
+                borderRadius: "14px",
+                fontSize: "16px",
+                fontWeight: 700,
+                textDecoration: "none",
+                color: cta ? "white" : "var(--pg-text)",
+                background: cta ? "var(--pg-primary)" : "transparent",
+                textAlign: cta ? "center" : "left",
+                marginTop: cta ? "8px" : 0,
+              }}
+            >
+              {label}
+            </a>
+          ))}
+        </div>
+      )}
     </>
   );
 }

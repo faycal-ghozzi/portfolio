@@ -21,10 +21,10 @@ export function ProjectsSection() {
   return (
     <section
       id="projects"
-      className="section-tinted"
+      className="section-tinted pg-section"
       style={{ padding: "100px 0", position: "relative", zIndex: 1 }}
     >
-      <div style={{ maxWidth: "1100px", margin: "0 auto", padding: "0 40px" }}>
+      <div className="pg-container" style={{ maxWidth: "1100px", margin: "0 auto", padding: "0 40px" }}>
         <Reveal>
           <div
             style={{
@@ -104,11 +104,13 @@ function ProjectCard({
 
   return (
     <div
+      className="pg-project-card"
       style={{
         background: "var(--pg-surface)",
         border: "1.5px solid var(--pg-border)",
         borderRadius: "24px",
         padding: "36px",
+        minWidth: 0,
         transition: "all 0.35s var(--pg-ease)",
         position: "relative",
         overflow: "hidden",

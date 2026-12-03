@@ -85,10 +85,10 @@ export function ContactSection() {
   return (
     <section
       id="contact"
-      className="section-tinted"
+      className="section-tinted pg-section"
       style={{ padding: "100px 0", position: "relative", zIndex: 1 }}
     >
-      <div style={{ maxWidth: "1100px", margin: "0 auto", padding: "0 40px" }}>
+      <div className="pg-container" style={{ maxWidth: "1100px", margin: "0 auto", padding: "0 40px" }}>
         <Reveal>
           <div
             style={{
@@ -200,7 +200,7 @@ export function ContactSection() {
                       }}
                     >
                       <span style={{ fontSize: "16px" }}>{icon}</span>
-                      <span style={{ flex: 1 }}>{label}</span>
+                      <span style={{ flex: 1, minWidth: 0, overflowWrap: "anywhere" }}>{label}</span>
                       <span style={{ color: "var(--pg-text3)", transition: "transform 0.2s" }}>→</span>
                     </a>
                   ))}

@@ -9,8 +9,8 @@ export function CertificationsSection() {
   const s = DATA.sections;
 
   return (
-    <section id="certifications" style={{ padding: "100px 0", position: "relative", zIndex: 1 }}>
-      <div style={{ maxWidth: "1100px", margin: "0 auto", padding: "0 40px" }}>
+    <section id="certifications" className="pg-section" style={{ padding: "100px 0", position: "relative", zIndex: 1 }}>
+      <div className="pg-container" style={{ maxWidth: "1100px", margin: "0 auto", padding: "0 40px" }}>
         <Reveal>
           <div
             style={{
@@ -54,6 +54,7 @@ export function CertificationsSection() {
           {DATA.certifications.map((cert, i) => (
             <Reveal key={cert.title} delay={`${(i % 2) * 0.1}s`}>
               <div
+                className="cert-card"
                 style={{
                   background: "var(--pg-surface)",
                   border: "1.5px solid var(--pg-border)",
