@@ -66,7 +66,7 @@ export function SkillsSection() {
         </Reveal>
 
         <div
-          style={{ display: "grid", gridTemplateColumns: "repeat(3, 1fr)", gap: "20px" }}
+          style={{ display: "grid", gridTemplateColumns: DATA.skillCategories.length === 4 ? "repeat(2, 1fr)" : "repeat(3, 1fr)", gap: "20px" }}
           className="skills-grid"
         >
           {DATA.skillCategories.map((cat, i) => {

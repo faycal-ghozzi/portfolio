@@ -140,6 +140,19 @@ export function EducationSection() {
                   >
                     {edu.degree}
                   </div>
+                  {(edu as any).details?.length > 0 && (
+                    <ul style={{ listStyle: "none", display: "flex", flexDirection: "column", gap: "7px", marginTop: "12px", padding: 0 }}>
+                      {((edu as any).details as string[]).map((d) => (
+                        <li
+                          key={d}
+                          style={{ fontSize: "13px", color: "var(--pg-text2)", display: "flex", gap: "10px", alignItems: "baseline" }}
+                        >
+                          <span style={{ color: "var(--pg-violet)", fontSize: "12px", flexShrink: 0, fontWeight: 700 }}>→</span>
+                          {d}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
               </div>
             </Reveal>

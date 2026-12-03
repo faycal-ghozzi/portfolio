@@ -3,6 +3,7 @@
 import { useLang } from "@/contexts/lang-context";
 import { Reveal } from "@/components/reveal";
 import Image from "next/image";
+import { CvDownload } from "@/components/cv-download";
 
 export function AboutSection() {
   const { DATA } = useLang();
@@ -194,37 +195,7 @@ export function AboutSection() {
 
             {/* Resume button */}
             <div style={{ marginTop: "32px" }}>
-              <a
-                href="/CV_Faycal_GHOZZI.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                style={{
-                  background: "var(--pg-surface)",
-                  color: "var(--pg-text)",
-                  padding: "15px 30px",
-                  borderRadius: "100px",
-                  fontWeight: 700,
-                  fontSize: "15px",
-                  textDecoration: "none",
-                  display: "inline-flex",
-                  alignItems: "center",
-                  gap: "8px",
-                  border: "2px solid var(--pg-border)",
-                  transition: "all 0.25s var(--pg-ease)",
-                }}
-                onMouseEnter={(e) => {
-                  (e.currentTarget as HTMLElement).style.transform = "translateY(-3px)";
-                  (e.currentTarget as HTMLElement).style.borderColor = "var(--pg-primary)";
-                  (e.currentTarget as HTMLElement).style.color = "var(--pg-primary)";
-                }}
-                onMouseLeave={(e) => {
-                  (e.currentTarget as HTMLElement).style.transform = "none";
-                  (e.currentTarget as HTMLElement).style.borderColor = "var(--pg-border)";
-                  (e.currentTarget as HTMLElement).style.color = "var(--pg-text)";
-                }}
-              >
-                {s.aboutResume}
-              </a>
+              <CvDownload />
             </div>
           </Reveal>
         </div>

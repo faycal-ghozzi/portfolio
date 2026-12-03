@@ -228,6 +228,29 @@ function ProjectCard({
         {project.description}
       </p>
 
+      {(project as any).highlights?.length > 0 && (
+        <ul
+          style={{
+            listStyle: "none",
+            display: "flex",
+            flexDirection: "column",
+            gap: "7px",
+            margin: "-8px 0 22px",
+            padding: 0,
+          }}
+        >
+          {((project as any).highlights as string[]).map((h) => (
+            <li
+              key={h}
+              style={{ fontSize: "13px", color: "var(--pg-text2)", lineHeight: 1.6, display: "flex", gap: "10px", alignItems: "baseline" }}
+            >
+              <span style={{ color: "var(--pg-primary)", fontWeight: 700, flexShrink: 0 }}>→</span>
+              {h}
+            </li>
+          ))}
+        </ul>
+      )}
+
       {/* Tags */}
       <div style={{ display: "flex", flexWrap: "wrap", gap: "8px", marginBottom: project.links.length ? "16px" : 0 }}>
         {project.technologies.map((tech) => (

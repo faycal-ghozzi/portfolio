@@ -1,106 +1,191 @@
 {
-    "description": "Ingénieur backend avec <strong>3+ ans</strong> d'expérience dans les intégrations financières, middleware de paiement et APIs scalables. Auteur de <strong>LazyKitty</strong>, un framework web Python open-source.",
-    "heroPills": ["Guitare", "Sim Racing", "Voyages", "Gaming", "Bidouillage", "Voitures Classiques"],
+    "description": "Ingénieur logiciel fullstack (Python, React) avec <strong>4 ans</strong> d'expérience sur des systèmes critiques en banque, mobilité multimodale et SaaS. Auteur de <strong>LazyKitty</strong>, un framework web Python open-source.",
+    "heroPills": [
+        "Guitare",
+        "Sim Racing",
+        "Voyages",
+        "Gaming",
+        "Bidouillage",
+        "Voitures Classiques"
+    ],
     "heroStats": [
-        { "count": 3, "suffix": "+", "label": "Ans d'exp." },
-        { "count": 6, "suffix": "+", "label": "Projets réalisés" },
-        { "count": 4, "suffix": "", "label": "Entreprises" },
-        { "count": 3, "suffix": "", "label": "Pays" }
+        {
+            "count": 4,
+            "suffix": "+",
+            "label": "Ans d'exp."
+        },
+        {
+            "count": 8,
+            "suffix": "+",
+            "label": "Projets réalisés"
+        },
+        {
+            "count": 4,
+            "suffix": "",
+            "label": "Entreprises"
+        },
+        {
+            "count": 3,
+            "suffix": "",
+            "label": "Pays"
+        }
     ],
     "skillCategories": [
         {
             "icon": "🧠",
             "label": "Backend",
             "colorClass": "sk-orange",
-            "skills": ["Python", "FastAPI", "Flask", "PHP", "C#", ".NET", "Node.js", "Java", "GraphQL", "SOAP/REST"]
+            "skills": [
+                "Python",
+                "FastAPI",
+                "Flask",
+                "SQLAlchemy",
+                "PHP/Laravel",
+                "Node.js",
+                "REST",
+                "SOAP",
+                "GraphQL",
+                "MQTT"
+            ]
         },
         {
             "icon": "⚛️",
             "label": "Frontend & Mobile",
             "colorClass": "sk-teal",
-            "skills": ["React", "Next.js", "React Native", "Expo", "Vue.js", "TypeScript", "JavaScript", "Tailwind CSS"]
+            "skills": [
+                "React",
+                "Next.js",
+                "TypeScript",
+                "React Native",
+                "Expo",
+                "Kotlin",
+                "Vue.js",
+                "Tailwind CSS"
+            ]
         },
         {
             "icon": "🗄️",
-            "label": "Data, Infra & IA",
+            "label": "Data, cloud & qualité",
             "colorClass": "sk-violet",
-            "skills": ["Docker", "GCP", "PostgreSQL", "MongoDB", "GTFS/RT", "Firestore", "ROS2", "TensorRT"]
+            "skills": [
+                "PostgreSQL",
+                "MySQL",
+                "MongoDB",
+                "Firestore",
+                "SQLite",
+                "Docker",
+                "GCP Cloud Run",
+                "CI/CD",
+                "pytest",
+                "Numba"
+            ]
+        },
+        {
+            "icon": "🤖",
+            "label": "IA & IA générative",
+            "colorClass": "sk-orange",
+            "skills": [
+                "Claude API",
+                "Gemini",
+                "Google Veo",
+                "ElevenLabs",
+                "Prompt engineering",
+                "Multi-model pipelines",
+                "FFmpeg",
+                "YOLO",
+                "TensorRT",
+                "ROS2"
+            ]
         }
     ],
     "contact": {
         "email": "faycal.ghozzi@gmail.com",
         "social": {
-            "GitHub": { "url": "https://github.com/faycal-ghozzi" },
-            "LinkedIn": { "url": "https://www.linkedin.com/in/faycal-ghozzi/" },
-            "X": { "url": "https://x.com/fayghz" }
+            "GitHub": {
+                "url": "https://github.com/faycal-ghozzi"
+            },
+            "LinkedIn": {
+                "url": "https://www.linkedin.com/in/faycal-ghozzi/"
+            },
+            "X": {
+                "url": "https://x.com/fayghz"
+            }
         }
     },
     "work": [
         {
-            "company": "CESI Strasbourg | Mon Trajet Vert",
+            "company": "CESI LINEACT | Mon Trajet Vert",
             "href": "https://www.montrajetvert.fr",
-            "title": "Ingénieur de recherche",
+            "title": "Ingénieur de recherche et innovation",
             "logoUrl": "/cesi.png",
             "start": "Juillet 2025",
-            "end": "Présent",
-            "description": "Ingénieur référent sur Mon Trajet Vert, calculateur d'itinéraires multimodaux couvrant 7 villes françaises. Réduction du temps d'ingestion GTFS de 49 heures à moins de 10 minutes (20M+ lignes, multi-fournisseurs) et de la latence de calcul RAPTOR de 1 minute à moins de 6 secondes sur les grandes villes.",
+            "end": "Décembre 2026",
+            "description": "Conception du moteur de calcul d'itinéraires multimodal de Mon Trajet Vert, couvrant 7 agglomérations françaises, et passage du code de recherche à une API testée, livrée à l'agence web et mobile Galadrim.",
             "bullets": [
-                "Ingénieur référent sur Mon Trajet Vert, calculateur d'itinéraires multimodaux couvrant 7 villes françaises (Strasbourg, Paris, Lyon, Nantes, Toulouse, Bordeaux, La Rochelle)",
-                "Conception d'un backend FastAPI sur GCP Cloud Run implémentant l'algorithme RAPTOR pour le calcul d'itinéraires multimodaux : tram, métro, bus, train, vélos GBFS, vélo personnel avec recherche de parkings vélo, et accessibilité PMR",
-                "Graphe piéton OSM pour les correspondances à pied et intégration Firestore via API GraphQL",
-                "Optimisation de l'ingestion GTFS (20M+ lignes, multi-fournisseurs) : réduction du temps d'initialisation de 49 heures à moins de 10 minutes, et de la latence RAPTOR de 1 minute à moins de 6 secondes sur les grandes villes",
-                "Développement d'un outil de benchmark basé sur Dijkstra pour valider les performances de RAPTOR",
-                "Gestion des cas particuliers GTFS : trajets nocturnes, jours fériés, normalisation des couleurs de lignes",
-                "Coordination de sprints hebdomadaires avec notre partenaire sur les livrables web/mobile ; encadrement de stagiaires et de doctorants"
+                "Backend de calcul d'itinéraires multimodal RAPTOR (transports en commun, marche, vélo, vélo en libre-service, covoiturage) pour 7 agglomérations ; version allégée déployée sur GCP Cloud Run, 500 utilisateurs test",
+                "Recherche 21× plus rapide à Paris (médiane 2,5 s → 116 ms), résultats identiques sur 700 trajets de test ; chargement des données de 641 s à 6 s (profilage, Numba, snapshots versionnés, cache LRU)",
+                "Pipeline quotidien automatisé : ~22 M d'horaires GTFS + OpenStreetMap, réseau routable de 29 M de liens, données temps réel de 7 systèmes de vélos en libre-service (GBFS)",
+                "Audit qualité GTFS : mises à jour des horaires rétablies pour 5 villes sur 7, réseau vélo de Paris réduit de 94 M à 2,65 M de liens",
+                "Gestion des cas particuliers GTFS (trajets de nuit, calendriers des jours fériés, couleurs de lignes) et outil de benchmark basé sur Dijkstra pour valider RAPTOR",
+                "Industrialisation de deux modèles de doctorants : covoiturage par optimisation (143/143 résultats identiques, 2,8× plus rapide) et recommandation par apprentissage par renforcement (1–3 ms, avec secours)",
+                "API REST FastAPI (OpenAPI) livrée à Galadrim, validée de bout en bout (19/19) ; 482 tests, image Docker de 11 Go à 2,2 Go, conformité RGPD",
+                "Interfaces de démonstration et tableaux de bord React pour présenter le moteur",
+                "Référent technique : revues de code et débogage, sprints hebdomadaires avec Galadrim, point mensuel avec 10 stagiaires, appui à 2 doctorants"
             ],
-            "stack": "Python · FastAPI · React · Docker · GCP Cloud Run · Firestore · GraphQL · GTFS/GTFS-RT · C#"
+            "stack": "Python · FastAPI · Numba · GTFS/GTFS-RT · GBFS · React · TypeScript · Docker · GCP Cloud Run · SQLAlchemy · Firestore · GraphQL · PostgreSQL · pytest"
         },
         {
             "company": "Banque Tuniso-Libyenne (BTL)",
             "href": "",
-            "title": "Lead Software Engineer",
+            "title": "Ingénieur logiciel",
             "logoUrl": "/btl.png",
             "start": "Octobre 2024",
             "end": "Juin 2025",
-            "description": "Lead Software Engineer sur deux projets critiques pour BTL, en parallèle de la refonte de deux applications bancaires existantes. Conception de bout en bout du middleware de paiement TuniChèque en Python/FastAPI, développé en interne plutôt que confié à un prestataire externe.",
+            "description": "Conception et développement de bout en bout d'applications bancaires : un middleware chèques réglementaire réalisé en interne plutôt qu'externalisé, un circuit d'approbation qui remplace le papier et une application de consultation SWIFT, toutes reliées à Temenos T24.",
             "bullets": [
-                "Conception de bout en bout du middleware de paiement TuniChèque en Python/FastAPI : API REST côté plateforme nationale centralisée des chèques (PECC), messages SOAP/OFS vers Temenos T24 R11 côté système bancaire, gestion des OTP et journalisation à deux niveaux (suivi quotidien global + traçabilité opération par opération) ; développement internalisé, évitant le recours à un prestataire externe",
-                "Refonte de deux applications bancaires critiques (opérations SWIFT : MT103, MT202, MT202COV, MT950 ; circuits d'approbation pour la compensation, la réservation de chèques et les crédits) : remplacement du SQL brut et des appels SOAP directement dans les vues par des services réutilisables, templates partagés et gestion des exceptions, réduisant significativement les pannes en production",
-                "Développement de BTL-Synthèse : application modulaire pour numériser et valider les bilans et comptes de résultat, avec contrôle automatique actif/passif, calcul de ratios financiers et traçabilité complète des saisies pour limiter le risque de fraude",
-                "Interlocuteur technique entre la direction BTL et Pixel Trade (prestataire externe) pour BTL M Banking (Android Kotlin, iOS natif, Symfony) et le site web : qualification des anomalies et suivi de leur résolution",
-                "Fourniture de logs et rapports aux équipes risque et audit : opérations SWIFT, changements de rôle, validations/refus dans les circuits d'approbation, saisies comptables"
+                "Middleware chèques (PECC), conçu de bout en bout : projet réglementaire (loi n° 2024-41) réalisé en interne après démonstration de faisabilité à la direction, face à un devis externe de 60 k€",
+                "Flux de consultation et de réservation de chèques par OTP entre l'application Kaoun et Temenos T24 (SOAP/OFS) ; API FastAPI (JWT, REST), interface React pour les chargés clients et journalisation à deux niveaux (suivi quotidien et traçabilité par opération)",
+                "Livré en ~6 semaines, dans les délais de la phase de test (janvier 2025), avant l'entrée en vigueur de la loi ; des centaines de demandes par jour jusqu'à mon départ",
+                "Application de workflow d'approbation (crédits, chèques, demandes clients), conçue et développée de zéro en Laravel/Blade : circuit complet du chargé client à la direction générale, relié à Temenos T24, qui remplace le circuit papier par une traçabilité numérique",
+                "Application de consultation SWIFT, confiée par la DSI : interface connectée à Temenos T24 en SOAP pour retrouver et lire les messages MT103, MT202, MT202COV et MT950",
+                "BTL-Synthèse : numérisation et contrôle des bilans et comptes de résultat des clients (contrôle actif/passif, ratios financiers, traçabilité complète des saisies) pour accélérer l'analyse du risque de crédit",
+                "Encadrement de 10 stagiaires (revues de code, débogage), dont 2 recrutés ; interlocuteur technique de BTL auprès de Kaoun, des autres banques et du prestataire Pixel Trade",
+                "Journaux et rapports pour les équipes risque et audit : opérations SWIFT, changements de rôle, validations et refus, saisies comptables"
             ],
-            "stack": "Python · FastAPI · React · MySQL · Temenos T24 · SOAP · API REST · JBase"
+            "stack": "Python · FastAPI · JWT · REST · SOAP/OFS · React · PHP/Laravel · Blade · Vite · MySQL · Temenos T24 · OTP"
         },
         {
             "company": "Hortensia Agency",
             "href": "",
-            "title": "Ingénieur Logiciel",
+            "title": "Ingénieur logiciel",
             "logoUrl": "/hortensia_agency.png",
             "start": "Mai 2024",
             "end": "Octobre 2024",
-            "description": "Participation à Project Curve, un logiciel de gestion de projet utilisant des équations sigmoïdes pour des prévisions plus précises des dates de fin et des coûts. Travail centré sur le débogage et l'intégration de solutions de paiement et d'abonnement avec Stripe.",
+            "description": "En télétravail sur Project Curve, un SaaS payant de planification de projets (WBS, courbes en S) qui prévoit dates de fin et coûts, dont j'ai construit la monétisation.",
             "bullets": [
-                "Travail sur Project Curve, prévision des dates de fin et des coûts de projet via une modélisation sigmoïde ; débogage du cœur de la plateforme",
-                "Intégration des solutions de paiement et d'abonnement Stripe : offres gratuites/payantes avec gestion du cycle de facturation par webhooks"
+                "Modèle d'abonnement : offres Pro et Business avec gestion d'équipe, offre gratuite, essai de 2 semaines puis retour à l'offre gratuite",
+                "Crédits par projet achetables en argent réel ; intégration Stripe (abonnements, paiements, webhooks)",
+                "Corrections et nouvelles pages sur le code React existant",
+                "Revues de code et optimisation de projets clients en Java/Spring Boot, C#/.NET et Vue.js ; coaching de stagiaires"
             ],
-            "stack": "Python · Flask · Java · Spring Boot · C# · .NET · React · MongoDB · Stripe"
+            "stack": "Python · Flask · React · Stripe · MongoDB · Java · Spring Boot · C# · .NET · Vue.js"
         },
         {
             "company": "7Systems GmbH",
             "href": "https://bmacloud.de",
-            "title": "Développeur Full Stack",
+            "title": "Ingénieur logiciel",
             "logoUrl": "/7s.png",
             "start": "Septembre 2022",
             "end": "Avril 2024",
-            "description": "Participation au développement et à la stabilisation de la plateforme SaaS bmacloud.de à Gummersbach, Allemagne. Migration du frontend legacy vers React et collaboration étroite avec les clients pour traduire leurs besoins en fonctionnalités.",
+            "description": "Développement de la plateforme SaaS bmacloud.de (supervision de systèmes d'alarme) dans une équipe de 8 en Allemagne (hybride), en contact direct avec les clients en anglais.",
             "bullets": [
                 "Migration du frontend legacy vers React",
-                "Collaboration étroite avec les clients pour traduire leurs besoins en fonctionnalités web et mobile",
-                "Mise en place de tests automatisés et amélioration du pipeline CI/CD, augmentant la productivité de l'équipe de 30 %",
-                "Campagnes de débogage approfondies réduisant les régressions et accélérant la livraison de nouvelles fonctionnalités"
+                "Pilotage à distance des centrales d'alarme depuis le navigateur : sirènes, unités de transmission, réinitialisation, alarmes par type de détecteur",
+                "Refonte de l'architecture pour accueillir de nouveaux modèles de centrales ; connexion DSL de la Wartungsbox (boîtier de maintenance) et échanges MQTT avec les équipements",
+                "Tests automatisés, CI/CD et campagnes de débogage ciblées pour réduire les régressions : +30 % de productivité pour l'équipe",
+                "Traduction des besoins clients en fonctionnalités web et mobile"
             ],
-            "stack": "React · PHP 7.4 · MySQL"
+            "stack": "React · PHP · MySQL · MQTT"
         }
     ],
     "education": [
@@ -111,27 +196,100 @@
             "logoUrl": "/esprit.jpg",
             "start": "2017",
             "end": "2022"
+        },
+        {
+            "school": "Stages d'ingénieur · Tunis",
+            "href": "",
+            "degree": "Quatre stages pendant mon cycle ingénieur",
+            "logoUrl": "",
+            "start": "2019",
+            "end": "2021",
+            "details": [
+                "Tunisie Télécom (été 2021) : prédiction de vente croisée (clustering, modèle prédictif)",
+                "ATB (été 2020) : chatbot NLP pour la plateforme atbnet, du prétraitement au déploiement",
+                "Banque Centrale de Tunisie (août 2019) : démo Android en Kotlin qui scanne un chèque et le compare à la base (authentique, falsifié, émetteur signalé). Le projet était alors à l'étude ; la loi de 2024 l'a rendu obligatoire",
+                "Ministère de l'Agriculture (2020) : outil de web scraping"
+            ]
         }
     ],
     "projects": [
         {
             "title": "LazyKitty, Framework Web Python",
             "href": "https://www.lazykitty.dev/",
-            "description": "Framework web Python open-source rendant des interfaces full-stack via WebSockets persistants, sans JavaScript ni templates HTML. Routage basé sur les fichiers à la Next.js, API de composants déclaratifs (Column, Row, Card, Table, Form...), état de session côté serveur, et moteur de migrations SQLite intégré.",
-            "technologies": ["Python", "Starlette", "WebSockets", "uvicorn", "morphdom"],
+            "description": "Framework web Python réactif open-source, actuellement en bêta fermée. Il affiche des interfaces full-stack via des WebSockets persistants, sans JavaScript ni templates HTML à écrire.",
+            "technologies": [
+                "Python",
+                "Starlette",
+                "WebSockets",
+                "uvicorn",
+                "morphdom"
+            ],
             "links": [
-                { "type": "Site Web", "href": "https://www.lazykitty.dev/", "icon": "globe" },
-                { "type": "GitHub", "href": "https://github.com/faycal-ghozzi", "icon": "github" }
+                {
+                    "type": "Site Web",
+                    "href": "https://www.lazykitty.dev/",
+                    "icon": "globe"
+                },
+                {
+                    "type": "GitHub",
+                    "href": "https://github.com/faycal-ghozzi",
+                    "icon": "github"
+                }
             ],
             "icon": "🐱",
             "logoUrl": "/lk.png",
-            "badge": "Open Source"
+            "badge": "Open Source",
+            "highlights": [
+                "Routage basé sur les fichiers, à la manière de Next.js",
+                "API de composants déclaratifs (Column, Row, Card, Table, Form…)",
+                "État de session côté serveur et moteur de migrations SQLite intégré"
+            ]
+        },
+        {
+            "title": "Pipeline de vidéos courtes par IA",
+            "href": "",
+            "description": "Une plateforme qui cherche, écrit, produit et programme chaque jour des vidéos courtes verticales (25 à 30 s) pour 3 chaînes thématiques sur les réseaux sociaux. Une personne valide chaque vidéo dans Telegram avant toute publication. Conçue et développée seul, du moteur au déploiement.",
+            "highlights": [
+                "Un seul moteur pour toutes les chaînes : une nouvelle chaîne = un dossier de réglages YAML et de prompts, sans toucher au code",
+                "Chaîne IA complète : recherche de sujets limitée à des sites de référence avec vérification des faits, script, images, clips animés, voix, synchronisation labiale, sous-titres et montage FFmpeg",
+                "Contrôle final par un modèle multimodal qui regarde la vidéo montée avec le son ; un plan défectueux est refait ou signalé au moment exact",
+                "Chaque appel payant réserve d'abord son coût estimé : ~2,2 à 2,5 $ par vidéo, plafond strict de 3 $",
+                "Apprend des retours : validations, notes et raisons de refus deviennent des leçons pour les scripts suivants",
+                "Publication sur TikTok, Instagram et YouTube uniquement après un clic « Publier », jamais deux fois sur le même réseau, avec statistiques à J+1, J+3 et J+7",
+                "352 tests automatisés avec de faux clients (0 $ dépensé), déploiement Docker, planificateur 24 h/24, sauvegarde nocturne sur Cloudflare R2 et tableau de bord web (coûts, fabrication en direct)"
+            ],
+            "technologies": [
+                "Python 3.12",
+                "SQLite",
+                "FFmpeg",
+                "Docker",
+                "pytest",
+                "Claude API",
+                "Gemini",
+                "Google Veo",
+                "ElevenLabs",
+                "Telegram Bot API",
+                "Cloudflare R2"
+            ],
+            "links": [],
+            "icon": "🎬",
+            "badge": "En production"
         },
         {
             "title": "Système de Perception Drone IA Temps Réel",
             "href": "",
             "description": "Plateforme de perception drone autonome bout-en-bout. YOLOv11 + TensorRT FP16 personnalisé sur NVIDIA Jetson Orin streame les détections en direct vers un tableau de bord opérateur React/TypeScript. Pipeline ROS2 modulaire avec tracking multi-objets centroïde et visualisation de télémétrie GPS/IMU.",
-            "technologies": ["Python", "ROS2", "YOLOv11", "TensorRT", "GStreamer", "Flask", "React", "TypeScript", "Jetson Orin"],
+            "technologies": [
+                "Python",
+                "ROS2",
+                "YOLOv11",
+                "TensorRT",
+                "GStreamer",
+                "Flask",
+                "React",
+                "TypeScript",
+                "Jetson Orin"
+            ],
             "links": [],
             "icon": "🚁"
         },
@@ -139,7 +297,17 @@
             "title": "Système de Tracking GPS Temps Réel",
             "href": "",
             "description": "Plateforme GPS full-stack : app Android (React Native/TypeScript) streamant des positions via WebSocket avec tampon hors-ligne et re-synchronisation automatique. Tableau de bord web avec trajectoires temps réel sur carte Leaflet, gestion de sessions, authentification JWT et suivi multi-appareils. Déployé sur Linux via Docker.",
-            "technologies": ["React Native", "TypeScript", "Node.js", "Express", "Socket.IO", "SQLite", "Leaflet", "JWT", "Docker"],
+            "technologies": [
+                "React Native",
+                "TypeScript",
+                "Node.js",
+                "Express",
+                "Socket.IO",
+                "SQLite",
+                "Leaflet",
+                "JWT",
+                "Docker"
+            ],
             "links": [],
             "icon": "📍"
         },
@@ -147,18 +315,40 @@
             "title": "Tic-Tac-Two, Jeu Multijoueur en Ligne",
             "href": "https://tic-tac-two-phi.vercel.app/",
             "description": "Jeu de Tic-Tac-Toe multijoueur full-stack avec une règle en plus : deux coups par tour. Communication WebSocket temps réel, déployé sur Vercel et Render.",
-            "technologies": ["Next.js", "TypeScript", "Node.js", "WebSockets"],
+            "technologies": [
+                "Next.js",
+                "TypeScript",
+                "Node.js",
+                "WebSockets"
+            ],
             "links": [
-                { "type": "Démo Live", "href": "https://tic-tac-two-phi.vercel.app/", "icon": "globe" },
-                { "type": "GitHub", "href": "https://github.com/faycal-ghozzi/tic-tac-two", "icon": "github" }
+                {
+                    "type": "Démo Live",
+                    "href": "https://tic-tac-two-phi.vercel.app/",
+                    "icon": "globe"
+                },
+                {
+                    "type": "GitHub",
+                    "href": "https://github.com/faycal-ghozzi/tic-tac-two",
+                    "icon": "github"
+                }
             ],
             "icon": "🎮"
         },
         {
             "title": "Middleware-BTL, Intégration Bancaire Core",
             "href": "",
-            "description": "Middleware de production en Python/FastAPI reliant la plateforme nationale PECC à Temenos T24 R11 via SOAP (messages OFS), avec une couche API REST pour les consommateurs internes, gestion des OTP et journalisation à deux niveaux.",
-            "technologies": ["Python", "FastAPI", "React", "JBase", "MySQL", "REST API", "SOAP", "Temenos T24"],
+            "description": "Middleware en production reliant la plateforme nationale des chèques (PECC) à Temenos T24 R11 en SOAP/OFS, avec une couche REST FastAPI, la gestion des OTP et une journalisation à deux niveaux. Projet réglementaire (loi n° 2024-41) réalisé en interne en ~6 semaines au lieu d'un devis externe de 60 k€ ; des centaines de demandes par jour.",
+            "technologies": [
+                "Python",
+                "FastAPI",
+                "React",
+                "JBase",
+                "MySQL",
+                "REST API",
+                "SOAP",
+                "Temenos T24"
+            ],
             "links": [],
             "icon": "🏦",
             "logoUrl": "/btl.png",
@@ -168,7 +358,12 @@
             "title": "BTL-Synthèse, Analyse des États Financiers",
             "href": "",
             "description": "Application modulaire en Python/FastAPI pour numériser et valider les bilans et comptes de résultat des clients. Logique de lignes financières configurable, validation automatique actif/passif/résultat fiscal, pour accélérer l'évaluation du risque crédit.",
-            "technologies": ["Python", "FastAPI", "React" , "MySQL"],
+            "technologies": [
+                "Python",
+                "FastAPI",
+                "React",
+                "MySQL"
+            ],
             "links": [],
             "icon": "📊",
             "logoUrl": "/btl.png",
@@ -209,14 +404,14 @@
         "skills": "Compétences",
         "projectsLabel": "Mes projets",
         "projectsTitle": "Ce que j'ai construit",
-        "projectsDescription": "Des frameworks open-source aux systèmes de perception drone et intégrations fintech en production.",
+        "projectsDescription": "D'un framework open-source aux pipelines vidéo IA, à la perception drone et aux intégrations bancaires en production.",
         "certificationsLabel": "Certifications",
         "certificationsTitle": "Apprentissage continu",
         "certificationsDescription": "Certifications et formations qui témoignent de mon engagement pour la croissance.",
         "contact": "Contact",
         "contactTitle": "Construisons quelque chose de <em>grand</em> ensemble",
         "present": "Présent",
-        "heroEyebrow": "Ouvert aux opportunités · Strasbourg, Toulouse, Paris ou remote",
+        "heroEyebrow": "Recherche un CDI · Disponible à partir de janvier 2027 · Strasbourg, Île-de-France, Toulouse ou télétravail",
         "heroH1a": "Je suis Fayçal,",
         "heroH1b": "ingénieur",
         "heroH1c": "logiciel",
@@ -224,19 +419,19 @@
         "heroCta2": "💬 Discutons",
         "aboutAvailable": "Disponible",
         "aboutTitle": "Ingénieur & bâtisseur dans l'âme",
-        "aboutP1": "Salut ! Je suis Fayçal, ingénieur backend avec <strong>3+ ans</strong> d'expérience dans les intégrations financières, middleware de paiement et APIs scalables. Je livre des systèmes production en Python et React.",
-        "aboutP2": "Mon travail couvre <strong>les middlewares bancaires critiques, les pipelines de données temps réel et les systèmes de perception autonome</strong>. J'aime du code rapide, fiable et que les équipes peuvent faire évoluer sans crainte.",
-        "aboutP3": "Actuellement ingénieur de recherche sur <em>Mon Trajet Vert</em> au CESI Strasbourg : 20M+ lignes GTFS traitées depuis 7 villes, ingestion réduite de 49h à moins de 10 min, et itinéraires calculés en moins de 6 secondes.<br>Aussi auteur de <em>LazyKitty</em>, un framework web Python open-source.",
-        "aboutP4": "Auteur de <em>LazyKitty</em>, un framework web Python open-source.",
+        "aboutP1": "Salut ! Je suis Fayçal, ingénieur logiciel fullstack (Python, React) avec <strong>4 ans</strong> d'expérience sur des systèmes critiques en banque, mobilité multimodale et SaaS. J'aime porter un produit de bout en bout : l'API, l'interface et l'intégration avec le système qui se trouve derrière.",
+        "aboutP2": "Dans une banque tunisienne, j'ai conçu un middleware chèques réglementaire et l'ai livré en interne en ~6 semaines, après avoir démontré sa faisabilité à la direction (devis externe : 60 k€). En R&D mobilité, j'ai rendu un moteur d'itinéraires RAPTOR <strong>21× plus rapide</strong> à Paris (médiane 2,5 s → 116 ms), avec des résultats identiques sur 700 trajets de test.",
+        "aboutP3": "Actuellement ingénieur de recherche et innovation sur <em>Mon Trajet Vert</em> au CESI LINEACT, à Strasbourg. Dans chaque équipe, je deviens le référent technique : revues de code, débogage, mentorat de stagiaires et de doctorants.",
+        "aboutP4": "En dehors du travail, je continue de construire : <em>LazyKitty</em>, un framework web Python open-source, et un pipeline IA qui produit des vidéos courtes chaque jour. Je parle couramment français et anglais, et j'ai des notions d'allemand.",
         "aboutChip1": "Auteur OSS",
         "aboutChip2": "R&D Mobilité",
-        "aboutChip3": "Fintech Builder",
-        "aboutChip4": "IA Embarquée",
+        "aboutChip3": "Systèmes bancaires",
+        "aboutChip4": "Pipelines IA",
         "aboutChip5": "Full-Stack",
         "aboutResume": "📄 Télécharger le CV",
         "skillsBadge": "Compétences",
         "skillsTitle": "Mes outils de travail",
-        "skillsSub": "Des middlewares bancaires aux systèmes de perception drone autonome. Voici ma boîte à outils.",
+        "skillsSub": "Des middlewares bancaires aux moteurs d'itinéraires et pipelines IA. Voici ma boîte à outils.",
         "expBadge": "Expérience",
         "expTitle": "Où j'ai travaillé",
         "expSub": "Mon parcours professionnel jusqu'ici.",
@@ -246,7 +441,7 @@
         "certBadge": "Certifications",
         "certTitle": "Apprentissage continu",
         "certSub": "Formations et certifications qui témoignent de mon engagement pour la croissance.",
-        "contactSub": "Ouvert aux postes d'ingénieur à Strasbourg, Toulouse, Paris ou en remote, ainsi qu'aux projets intéressants. Je réponds généralement en 24h. Parlons-en !",
+        "contactSub": "Je recherche un CDI d'ingénieur à partir de janvier 2027, de préférence à Strasbourg ou en Île-de-France. Je suis aussi ouvert à Toulouse et au télétravail, et mobile pour le bon poste. Je réponds généralement en 24 h. Parlons-en !",
         "contactNameLabel": "Nom",
         "contactNamePh": "Votre nom",
         "contactEmailLabel": "E-mail",
@@ -257,6 +452,9 @@
         "contactSend": "Envoyer ✉️",
         "contactSent": "Envoyé ! 🎉",
         "footerBuilt": "",
-        "hireMe": "Me recruter ✨"
+        "hireMe": "Me recruter ✨",
+        "cvChoose": "Quelle version ?",
+        "cvEnglish": "English",
+        "cvFrench": "Français"
     }
 }

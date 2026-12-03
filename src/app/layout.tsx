@@ -20,9 +20,9 @@ const fontDisplay = FontDisplay({
 });
 
 const SITE_URL = "https://fayghz.com";
-const SITE_TITLE = "Fayçal Ghozzi | Backend Software Engineer - Python, FastAPI, React";
+const SITE_TITLE = "Fayçal Ghozzi | Fullstack Software Engineer - Python, FastAPI, React";
 const SITE_DESCRIPTION =
-  "Fayçal Ghozzi, backend engineer building fintech APIs and payment middleware in Python, FastAPI and React. Open to roles in Strasbourg, Toulouse, Paris or remote.";
+  "Fayçal Ghozzi, fullstack software engineer (Python, FastAPI, React) with 4 years on banking, multimodal mobility and SaaS systems. Looking for a permanent role from January 2027 in Strasbourg, the Paris area, Toulouse or remote.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -34,6 +34,7 @@ export const metadata: Metadata = {
   keywords: [
     "Fayçal Ghozzi",
     "Faycal Ghozzi",
+    "fullstack software engineer",
     "backend software engineer",
     "Python developer",
     "FastAPI developer",
@@ -41,12 +42,14 @@ export const metadata: Metadata = {
     "fintech API integration",
     "payment middleware engineer",
     "software engineer Strasbourg",
-    "software engineer Toulouse",
     "software engineer Paris",
+    "software engineer Toulouse",
     "remote software engineer France",
     "software engineer portfolio",
     "GTFS RAPTOR mobility engineer",
     "banking middleware developer",
+    "RAPTOR journey planner",
+    "generative AI pipeline engineer",
   ],
   authors: [{ name: "Fayçal Ghozzi", url: SITE_URL }],
   creator: "Fayçal Ghozzi",
@@ -67,7 +70,7 @@ export const metadata: Metadata = {
         url: "/me.png",
         width: 1254,
         height: 1254,
-        alt: "Fayçal Ghozzi - Backend Software Engineer",
+        alt: "Fayçal Ghozzi - Fullstack Software Engineer",
       },
     ],
   },
@@ -99,11 +102,11 @@ const personJsonLd = {
   name: "Fayçal Ghozzi",
   url: SITE_URL,
   image: `${SITE_URL}/me.png`,
-  jobTitle: "Backend Software Engineer",
+  jobTitle: "Fullstack Software Engineer",
   description: SITE_DESCRIPTION,
   worksFor: {
     "@type": "Organization",
-    name: "CESI Strasbourg",
+    name: "CESI LINEACT",
   },
   address: {
     "@type": "PostalAddress",
@@ -124,6 +127,8 @@ const personJsonLd = {
     "Payment Middleware",
     "GTFS",
     "Fintech",
+    "Temenos T24",
+    "Generative AI",
   ],
 };
 
